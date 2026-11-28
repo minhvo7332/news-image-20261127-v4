@@ -30,6 +30,6 @@ every run.
 ## Stories
 
 25 stories, all events of 27 November 2026 as reported that day: Brussels,
-the Strait of Hormuz, Kyiv, Gaza, Madrid, Wellington, Kinshasa and Karachi
-are marked 1-8 on the map. Headlines are the author's own summaries of the
-day's wire reporting.
+the Strait of Hormuz, Kyiv, Kuwait, Madrid, Wellington, eastern DRC and
+Karachi are marked 1-8 on the map. Headlines are the author's own summaries
+of the day's wire reporting.

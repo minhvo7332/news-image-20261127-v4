@@ -112,10 +112,10 @@ MARKERS = [
     (1, 4.35, 50.85, "Brussels", "EU summit deadlocks"),
     (2, 56.5, 26.5, "Strait of Hormuz", "Gulf tanker tensions"),
     (3, 30.5, 50.45, "Kyiv", "155 drones overnight"),
-    (4, 34.45, 31.5, "Gaza", "Strikes kill 10"),
+    (4, 48.0, 29.4, "Kuwait", "Two Italians killed"),
     (5, -3.7, 40.4, "Madrid", "Spain votes Sunday"),
     (6, 174.8, -41.3, "Wellington", "Hung parliament"),
-    (7, 15.3, -4.3, "Kinshasa", "Ebola tops 12,000"),
+    (7, 29.5, 1.5, "Eastern DRC", "Ebola tops 12,000"),
     (8, 67.0, 24.9, "Karachi", "Collapse toll rises"),
 ]
 
@@ -125,13 +125,12 @@ LEADS = [
      "on the 2028-2034 budget or a \u20ac45bn loan for Ukraine. "
      "A decision waits until December."),
     ("THE GULF", "US stops a second ship as Gulf tensions climb",
-     "Washington says it disabled another vessel breaching its blockade of "
-     "Iranian ports, days after a strike on Saudi Aramco's Jazan refinery "
-     "killed one worker. Brent crude nears $97 a barrel."),
+     "Washington says it disabled another vessel breaching the US blockade "
+     "of Iranian ports, a day after a strike on Saudi Aramco's Jazan "
+     "refinery killed one worker. Brent crude nears $98 a barrel."),
     ("UKRAINE", "Russia fires 155 drones in a night of strikes",
-     "Air defences down 110 of them, but hits are reported at 27 sites and "
-     "one man is killed in Zaporizhzhia. Estonia scrambles NATO jets over "
-     "possible drone activity."),
+     "Air defences down 110 of them, but hits are reported at 27 sites. "
+     "Estonia scrambles NATO jets over possible drone activity."),
 ]
 
 GRID = [
@@ -139,14 +138,14 @@ GRID = [
      "Sanchez makes a final pitch to defy the surveys in a snap election."),
     ("NEW ZEALAND", "Coalition falls one seat short of a majority",
      "Luxon's bloc holds 65 of 130 seats; the Opportunity Party decides."),
-    ("GAZA", "Israeli strikes kill 10, including a Hamas official",
-     "Khaled Abu Nada dies in Deir al-Balah, the third senior figure in days."),
+    ("KUWAIT", "Two Italians killed in Kuwait drone attack",
+     "Technicians servicing air-defence antennas die; Iran denies blame."),
     ("CONGO", "Ebola outbreak passes 12,000 confirmed cases",
-     "5,904 dead, health data shows; fighting in Ituri hampers responders."),
-    ("PAKISTAN", "Karachi collapse toll reaches seven, 14 missing",
-     "Rescuers keep pulling bodies from the Baloch Colony rubble."),
-    ("EGYPT", "Cairo tanker fire kills 31, injures 21",
-     "A fuel tanker overturns on the Ring Road; its driver is detained."),
+     "Health data shows 12,021 infections; responders warn the true toll may be far higher."),
+    ("PAKISTAN", "Karachi collapse toll reaches eight",
+     "About 10 people are still missing in the Baloch Colony rubble."),
+    ("EGYPT", "Cairo tanker driver arrested over fatal crash",
+     "The 21-year-old faces charges after the Ring Road fire killed 31."),
     ("UNITED STATES", "Thanksgiving storm cuts power to 800,000",
      "High winds and flooding hit the East Coast as clean-up begins."),
     ("MARKETS", "Stocks rally as AI-profit fears ease",
@@ -163,8 +162,8 @@ GRID = [
      "Tallinn acts as NATO jets scramble over drone reports."),
     ("BRAZIL", "Lula names banker Trabuco finance minister",
      "The Bradesco chairman takes the economy portfolio."),
-    ("TURKEY", "Ankara ratifies Mecca defence pact",
-     "The deal with Pakistan and Saudi Arabia treats an attack on one as an attack on all."),
+    ("TURKEY", "Erdogan signs Mecca defence pact",
+     "The president signs off the deal with Pakistan and Saudi Arabia."),
     ("SOUTH SUDAN", "Kiir lifts emergency in four states",
      "The move comes under three months before the February 2027 vote."),
 ]
@@ -172,9 +171,9 @@ GRID = [
 TICKER = [
     "US Air Force cloud platform hit in a reported cyber breach",
     "UN names 16 hunger hotspots; famine risk in Sudan and South Sudan",
-    "Eight migrants found dead off the Canary Islands",
-    "Bangladesh garment workers clash with police over pay",
-    "Chinese stocks post their biggest daily rise in about two years",
+    "At least eight migrants found dead off the Canary Islands",
+    "380,000 displaced from Kordofan, the UN says",
+    "Anthropic shares jump after the biggest IPO ever",
     "Norse Atlantic halts flights and warns of bankruptcy",
 ]
 
