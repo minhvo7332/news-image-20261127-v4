@@ -141,7 +141,7 @@ GRID = [
     ("KUWAIT", "Two Italians killed in Kuwait drone attack",
      "Technicians servicing air-defence antennas die; Iran denies blame."),
     ("CONGO", "Ebola outbreak passes 12,000 confirmed cases",
-     "Health data shows 12,021 infections; responders warn the true toll may be far higher."),
+     "12,021 infections; responders warn the true toll is higher."),
     ("PAKISTAN", "Karachi collapse toll reaches eight",
      "About 10 people are still missing in the Baloch Colony rubble."),
     ("EGYPT", "Cairo tanker driver arrested over fatal crash",
@@ -166,15 +166,27 @@ GRID = [
      "The president signs off the deal with Pakistan and Saudi Arabia."),
     ("SOUTH SUDAN", "Kiir lifts emergency in four states",
      "The move comes under three months before the February 2027 vote."),
+    ("MYANMAR", "Myanmar rejects ICJ genocide ruling",
+     "The military-backed government refuses to carry out the court's orders."),
+    ("EUROPE", "Russian sabotage in Europe up 16%",
+     "A study counts more incidents in the year to September 2026."),
+    ("BRITAIN", "UK warns AI tools speed up hacks",
+     "The cyber agency says AI is accelerating attacks."),
+    ("GERMANY", "Germany posts 9,000 more jobless",
+     "Hiring slows as the labour market cools."),
 ]
 
 TICKER = [
-    "US Air Force cloud platform hit in a reported cyber breach",
-    "UN names 16 hunger hotspots; famine risk in Sudan and South Sudan",
-    "At least eight migrants found dead off the Canary Islands",
-    "380,000 displaced from Kordofan, the UN says",
-    "Anthropic shares jump after the biggest IPO ever",
-    "Norse Atlantic halts flights and warns of bankruptcy",
+    "Air Force cloud breached",
+    "UN: 16 hunger hotspots",
+    "8+ migrants dead, Canaries",
+    "380,000 flee Kordofan",
+    "Anthropic jumps after IPO",
+    "Norse Atlantic halts flights",
+    "CPTPP seeks expansion",
+    "Duterte denies ICC charges",
+    "De Cos named ECB chief",
+    "China defence education plan",
 ]
 
 
@@ -208,7 +220,7 @@ def draw_masthead(draw):
     sub = font(SANS, 15)
     draw.text((36, 22), "THE WORLD IN ONE PAGE", font=kicker, fill=RED)
     draw.text((36, 44), "Friday 27 November 2026", font=title, fill=INK)
-    right = "25 STORIES  \u00b7  6 CONTINENTS  \u00b7  ONE DAY"
+    right = "33 STORIES  \u00b7  6 CONTINENTS  \u00b7  ONE DAY"
     tw = draw.textlength(right, font=sub)
     draw.text((988 - tw, 30), right, font=sub, fill=SOFT)
     draw.line([(36, 102), (988, 102)], fill=RULE, width=2)
@@ -233,17 +245,17 @@ def draw_leads(draw):
 
 
 def draw_map_panel(draw):
-    box = (36, 322, 640, 196)
+    box = (36, 322, 640, 176)
     draw_map(draw, box)
     caption = font(SANS_B, 13)
-    draw.text((36, 524), "WHERE THE DAY HAPPENED  \u2014  EIGHT PLACES TO WATCH",
+    draw.text((36, 504), "WHERE THE DAY HAPPENED  \u2014  EIGHT PLACES TO WATCH",
               font=caption, fill=INK)
     lx, ly = 700, 322
     title = font(SANS_B, 15)
     draw.text((lx, ly), "ON THE MAP", font=title, fill=RED)
     item = font(SANS, 14)
     bold = font(SANS_B, 14)
-    y = ly + 26
+    y = ly + 24
     for num, _lon, _lat, place, label in MARKERS:
         draw.ellipse([lx, y + 2, lx + 15, y + 17], fill=RED)
         tw = draw.textlength(str(num), font=font(SANS_B, 11))
@@ -253,17 +265,17 @@ def draw_map_panel(draw):
         tw2 = draw.textlength(place, font=bold)
         draw.text((lx + 24 + tw2 + 8, y), "\u2014 " + label,
                   font=item, fill=SOFT)
-        y += 24
-    draw.line([(36, 552), (988, 552)], fill=RULE, width=1)
+        y += 22
+    draw.line([(36, 528), (988, 528)], fill=RULE, width=1)
 
 
 def draw_grid(draw):
     col_w, gap = 464, 24
-    x0, y0 = 36, 568
-    row_h = 49
+    x0, y0 = 36, 544
+    row_h = 41
     tag = font(SANS_B, 12)
-    head = font(SERIF_B, 15)
-    body = font(SANS, 12)
+    head = font(SERIF_B, 14)
+    body = font(SANS, 11)
     for i, (kicker, headline, summary) in enumerate(GRID):
         col, row = i % 2, i // 2
         x = x0 + col * (col_w + gap)
@@ -271,9 +283,9 @@ def draw_grid(draw):
         draw.text((x, y), kicker, font=tag, fill=RED)
         tw = draw.textlength(kicker, font=tag)
         draw.text((x + tw + 8, y - 1), headline, font=head, fill=INK)
-        para(draw, x, y + 19, summary, body, col_w, fill=SOFT, leading=15)
+        para(draw, x, y + 17, summary, body, col_w, fill=SOFT, leading=14)
         if col == 0:
-            draw.line([(x + col_w + 11, y), (x + col_w + 11, y + 42)],
+            draw.line([(x + col_w + 11, y), (x + col_w + 11, y + 34)],
                       fill=(210, 210, 210), width=1)
     draw.line([(36, 968), (988, 968)], fill=RULE, width=1)
 
@@ -284,7 +296,7 @@ def draw_ticker(draw):
     draw.text((36, 978), "ALSO TODAY", font=small, fill=RED)
     x = 36 + draw.textlength("ALSO TODAY", font=small) + 12
     para(draw, x, 978, "  \u2022  ".join(TICKER), item, 988 - x,
-         fill=SOFT, leading=15)
+         fill=SOFT, leading=14)
 
 
 def build():
